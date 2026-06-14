@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+	  <meta charset="UTF-8">
+	   <meta name="viewport" content="width=device-width , initial-scale=1.0">
+	     </head>
+		 <body>
+		    <h1>JavaScript Functions Basics pt.2</h1>
+			<script>
+			let passwrd = prompt(`Enter a password. 
+Make sure to: 
+*input at least 8 charcters.
+*include numbers.`);
+			
+			function checklength (input) {
+			if (input.length >= 8) {
+			 return true
+			 }
+			 
+			 else {
+			 return false
+			 }
+			 }
+			 
+			 console.log(checklength(passwrd));
+			 
+			 
+			 function checkdigit (input) {
+			 return /\d/.test(input);
+			 }
+			 console.log(checkdigit(passwrd));
+			 
+			 function checkpassword (input) {
+			 if (checklength(input) && checkdigit(input)) {
+			  alert("Strong Password");
+			  }
+			  else {
+			  alert("Weak Password");
+			  }
+			  }
+			  
+			checkpassword(passwrd);
+			
+			</script>
+			</body>
+			</html>

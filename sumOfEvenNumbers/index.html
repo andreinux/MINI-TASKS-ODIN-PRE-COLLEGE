@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+	  <meta charset="UTF-8">
+	   <meta name="viewport" content="width=device-width , initial-scale=1.0">
+	     </head>
+		 
+		 <body>
+		 <script> 
+		 //Write two functions that convert temperatures from Fahrenheit to Celsius, and vice versa:
+		 //Because we are human, we want the result temperature to be rounded to one decimal place: i.e., convertToCelsius(100) should return 37.8 and not 37.77777777777778.
+		 let conversionType = parseInt(prompt(`Choose a conversion type(input the Number of the type of Conversion:
+1.Celcius to Fahrenheit
+2.Fahrenheit to Celcius`));
+		 
+		 
+		 	 
+		function convertCelcius (input) {
+		   result = (input * 9/5) + 32;
+		   roundedResult= Math.round(result * 10) /10;
+		   return roundedResult + "°F";
+		   }
+		   
+	    function convertFahrenheit (input) {
+		   result = (input - 32) * 5/9;
+		   roundedResult = Math.round(result* 10) /10;
+		   return roundedResult + "°C";
+		   }
+		   
+		   
+		   
+		 
+		 if (conversionType ===1) {
+			let c = parseInt(prompt("Enter °C"));
+			alert(convertCelcius(c));
+		 }
+		 else if (conversionType === 2) {
+			let f = parseInt(prompt("Enter °F"));
+			alert(convertFahrenheit(f));
+		 }
+		 
+		 else {
+			 alert("Please Input the corresponding Number of the type of conversion");
+		 }
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+		 
+	
+		   
+		   
+
+		 
+		   
+
+
+  
+  
+  
+  
+  
+  
+  
+		 </script>
+		 <h1>Sum Of Trippled Evens</h1>
+		 </body>

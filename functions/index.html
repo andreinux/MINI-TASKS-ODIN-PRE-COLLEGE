@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+	  <meta= "viewport" content="width=device-width , initial-scale=1.0">
+	     </head>
+		 
+		 <body>
+		   <h1>JavaScript Functions</h1>
+		   
+		   <script>
+		let studentName= prompt("What is Your Name?");
+		let math = Number(prompt("What is your Math Grade?"));
+		let science = Number(prompt("What is your Science Grade?"));
+		let english = Number(prompt("What is your English Grade?"));
+		
+		function calculateAverage(grade1,grade2,grade3) {
+		  return  (grade1 + grade2 +grade3) /3 
+		  
+		  }
+		 
+		 let average= calculateAverage(math,science,english);
+		 
+		 function remarks(average) {
+		       if (average >=75) {
+                  return "Passed"
+				  }
+				  
+				  else {
+				  return "Failed"
+				  }
+				  }
+		
+		console.log("Name: " , studentName)
+		console.log("General Average" , calculateAverage(math, science, english));
+         console.log("Remarks" , remarks(average));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		   </script>
+		   
+		   </body>
+		   </html>

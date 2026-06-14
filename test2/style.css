@@ -1,0 +1,159 @@
+
+.container {
+	display: flex;
+	flex-flow: column wrap;
+	
+
+}
+.header {
+	background-color: #000080;
+	height: 50px;
+	font-weight: bold;
+	color: #ffd700;
+	font-size: 40px;	
+	border-radius: 5px;
+}
+
+.center {
+	display: flex;
+	height: 90%;
+	background-image: url("./logo.jpg");
+	background-size: contain;
+	background-repeat:no-repeat;
+	background-position: center;
+	
+	
+	
+}
+.sidebar {
+	display: flex;
+	flex-direction: column;
+	width: 20%;
+	background-color: #b2b6ba;
+	height: 80vh;
+	flex-shrink: 0;
+	border-radius: 5px;
+}
+.btn {
+	width: 130px;
+	height: 35px;
+	margin-bottom: 20px;
+	font-weight: bold;
+	font-size: 15px;
+	background-color: #000080;
+	color: white;
+	margin-top: 20px;
+	border-radius: 5px;
+	border: none;
+	flex-shrink: 0;
+	
+}
+.content {
+	display: flex;
+	flex-flow: row wrap;
+	flex-wrap: wrap;
+	margin-top: 20px;
+	
+}
+
+.footer {
+	justify-content: flex-end;
+	align-content: flex-end;
+}
+
+.cards {
+	background-color: #d2d5d8;
+	gap: 20px;
+	height: 180px;
+	width: 220px;
+	margin-left: 60px;
+	border-radius: 5px;
+	font-weight: bold;
+	font-size: 25px;
+	justify-content: center;
+	padding: 5px;
+	color: #000080;
+	
+}
+
+.footer {
+	display: flex;
+	height: 50px;
+	font-weight: bold;
+	
+
+}
+#logo {
+	width: 80px;
+	height:80px;
+	
+}
+
+.quote {
+	color: #000080;
+}
+#comp {
+	background-image: url("./tech.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+#engineering {
+	background-image: url("./eng.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+#business {
+	background-image: url("./business.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+#health {
+	background-image: url("./health.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+#arts {
+	background-image: url("./arts.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+#edu {
+	background-image: url("./edu.jpg");
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 120px auto;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.sd-btm {
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	flex-wrap: wrap;
+	margin-top: 15px;
+	font-size: 29px;
+	color: #000080;
+	font-family: "Brush Script MT",cursive;
+}
+
+#logo1 {
+	width: 100px;
+	height: 100px;
+	border-radius:50px;
+}
